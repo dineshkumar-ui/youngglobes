@@ -1,0 +1,83 @@
+// =============================================================================
+// Layout › Site footer
+// =============================================================================
+
+.site-footer {
+  background: $yg-cream;
+  border-top: 1px solid $yg-border;
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+  padding-bottom: 1.75rem;
+}
+
+.site-footer__top {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(3, 1fr);
+  gap: 2rem;
+
+  @media (max-width: 991.98px) { grid-template-columns: 1fr 1fr; }
+  @media (max-width: 575.98px) { grid-template-columns: 1fr; }
+}
+
+.footer-brand {
+  .site-brand { font-size: 1.25rem; }
+  p { color: $yg-muted; max-width: 34ch; margin-top: 0.9rem; }
+}
+
+.footer-social {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1.1rem;
+
+  a {
+    width: 38px; height: 38px;
+    display: inline-grid; place-items: center;
+    border: 1px solid $yg-border;
+    border-radius: $yg-radius-sm;
+    color: $yg-ink;
+    background: #fff;
+
+    &:hover { background: $yg-accent; border-color: $yg-accent; }
+  }
+}
+
+.footer-col {
+  h4 {
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $yg-muted-200;
+    margin-bottom: 1rem;
+  }
+
+  ul { list-style: none; padding: 0; margin: 0; }
+  li + li { margin-top: 0.55rem; }
+
+  a {
+    color: $yg-text;
+    font-size: 0.95rem;
+    &:hover { color: $yg-accent-700; }
+  }
+
+  .footer-contact-line {
+    display: block;
+    color: $yg-text;
+    font-size: 0.95rem;
+    span { display: block; color: $yg-muted-200; font-size: 0.78rem; }
+  }
+}
+
+.site-footer__bottom {
+  margin-top: clamp(2rem, 4vw, 3rem);
+  padding-top: 1.5rem;
+  border-top: 1px solid $yg-border;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.88rem;
+  color: $yg-muted;
+
+  a { color: $yg-muted; &:hover { color: $yg-ink; } }
+  .footer-legal { display: flex; gap: 1.25rem; }
+}

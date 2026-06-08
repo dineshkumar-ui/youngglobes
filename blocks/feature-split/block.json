@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/feature-split",
+	"title": "Feature Split",
+	"category": "youngglobes",
+	"icon": "align-pull-left",
+	"description": "Two-column feature: text + checklist on one side, media with a stat badge on the other.",
+	"keywords": [ "feature", "split", "media text", "checklist" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"eyebrow": { "type": "string", "default": "Why us" },
+		"title": { "type": "string", "default": "Growth tied to the numbers that matter" },
+		"text": { "type": "string", "default": "We run channels as one system — search, paid, social and lifecycle — measured against pipeline and revenue, with a content engine that keeps compounding." },
+		"checks": { "type": "array", "default": [], "items": { "type": "string" } },
+		"mediaId": { "type": "number", "default": 0 },
+		"mediaUrl": { "type": "string", "default": "" },
+		"badgeValue": { "type": "string", "default": "3.2×" },
+		"badgeLabel": { "type": "string", "default": "Return on ad spend" },
+		"mediaSide": { "type": "string", "default": "right" }
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/process-steps",
+	"title": "Process Steps",
+	"category": "youngglobes",
+	"icon": "editor-ol",
+	"description": "Numbered, low-risk path to production — a row of process steps.",
+	"keywords": [ "process", "steps", "timeline", "how it works" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"tone": { "type": "string", "default": "light" },
+		"items": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "object" }
+		}
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

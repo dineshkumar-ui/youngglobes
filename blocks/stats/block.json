@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/stats",
+	"title": "Stats Strip",
+	"category": "youngglobes",
+	"icon": "chart-bar",
+	"description": "A row of animated key metrics (value + suffix + label).",
+	"keywords": [ "stats", "metrics", "numbers", "counters" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"tone": { "type": "string", "default": "light" },
+		"items": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "object" }
+		}
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

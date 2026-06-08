@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/cta-band",
+	"title": "CTA Band",
+	"category": "youngglobes",
+	"icon": "megaphone",
+	"description": "Dark call-to-action band with headline, two buttons and a checklist of reassurances.",
+	"keywords": [ "cta", "call to action", "contact", "band" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"eyebrow": { "type": "string", "default": "Let's build" },
+		"title": { "type": "string", "default": "Have a project in mind? Let's make it real." },
+		"text": { "type": "string", "default": "Tell us where you want to go. We'll map the fastest route there — and the team to get you moving." },
+		"primaryLabel": { "type": "string", "default": "Get a Free Consultation" },
+		"primaryUrl": { "type": "string", "default": "/contact/" },
+		"secondaryLabel": { "type": "string", "default": "Book a Call" },
+		"secondaryUrl": { "type": "string", "default": "/contact/" },
+		"checks": { "type": "array", "default": [], "items": { "type": "string" } }
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

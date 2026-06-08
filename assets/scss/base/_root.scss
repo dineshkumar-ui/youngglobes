@@ -1,0 +1,32 @@
+// =============================================================================
+// Base › Root custom properties
+// Expose brand tokens as CSS variables so blocks, inline styles and JS can
+// reference them at runtime.
+// =============================================================================
+
+:root {
+  --yg-accent: #{$yg-accent};
+  --yg-accent-600: #{$yg-accent-600};
+  --yg-accent-700: #{$yg-accent-700};
+  --yg-accent-soft: #{$yg-accent-soft};
+
+  --yg-ink: #{$yg-ink};
+  --yg-paper: #{$yg-paper};
+  --yg-cream: #{$yg-cream};
+  --yg-cream-200: #{$yg-cream-200};
+
+  --yg-text: #{$yg-text};
+  --yg-muted: #{$yg-muted};
+  --yg-border: #{$yg-border};
+
+  --yg-on-dark: #{$yg-on-dark};
+  --yg-on-dark-muted: #{$yg-on-dark-muted};
+
+  --yg-radius: #{$yg-radius};
+  --yg-radius-lg: #{$yg-radius-lg};
+  --yg-shadow: #{$yg-shadow};
+  --yg-shadow-lg: #{$yg-shadow-lg};
+
+  --yg-font-display: #{$yg-font-display};
+  --yg-font-body: #{$yg-font-body};
+}

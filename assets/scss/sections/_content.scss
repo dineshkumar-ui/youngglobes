@@ -1,0 +1,76 @@
+// =============================================================================
+// Sections › Article / entry content (single posts, resources, pages)
+// =============================================================================
+
+.entry-content {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: $yg-text;
+
+  > * + * { margin-top: 1.25rem; }
+
+  h2 { margin-top: 2.5rem; }
+  h3 { margin-top: 2rem; }
+
+  a { color: $yg-accent-700; text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: $yg-accent-600; }
+
+  img, figure { border-radius: $yg-radius; }
+
+  blockquote {
+    border-left: 3px solid $yg-accent;
+    padding: 0.25rem 0 0.25rem 1.5rem;
+    margin: 2rem 0;
+    font-family: $yg-font-display;
+    font-size: 1.35rem;
+    font-weight: 500;
+    color: $yg-ink;
+  }
+
+  ul, ol { padding-left: 1.4rem; }
+  li + li { margin-top: 0.4rem; }
+
+  pre {
+    background: $yg-ink;
+    color: $yg-on-dark;
+    padding: 1.25rem;
+    border-radius: $yg-radius;
+    overflow: auto;
+  }
+
+  code { background: $yg-cream-200; padding: 0.15em 0.4em; border-radius: 5px; font-size: 0.92em; }
+  pre code { background: transparent; padding: 0; }
+}
+
+// Single entry header.
+.entry-header {
+  &__meta {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem;
+    font-size: 0.88rem; color: $yg-muted;
+    margin-bottom: 1rem;
+  }
+  &__title { @include yg-fluid(font-size, 2rem, 3rem); max-width: 22ch; }
+}
+
+.entry-featured {
+  border-radius: $yg-radius-lg;
+  overflow: hidden;
+  margin: 2rem 0;
+  aspect-ratio: 16 / 8;
+  img { width: 100%; height: 100%; object-fit: cover; }
+}
+
+// Author / share footer.
+.entry-footer {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid $yg-border;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+// Tags / terms list.
+.yg-terms { display: flex; flex-wrap: wrap; gap: 0.5rem; }

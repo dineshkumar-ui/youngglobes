@@ -1,0 +1,132 @@
+// =============================================================================
+// Components › Misc — page header, breadcrumbs, pagination, accordion
+// =============================================================================
+
+// Inner page hero / page title banner.
+.page-hero {
+  background: $yg-ink;
+  color: $yg-on-dark;
+  text-align: center;
+  padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(3rem, 6vw, 5rem);
+  position: relative;
+  overflow: hidden;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: auto -10% -60% -10%;
+    height: 80%;
+    background: radial-gradient(ellipse at center, rgba(246, 197, 0, 0.22), transparent 65%);
+    pointer-events: none;
+  }
+
+  h1 { color: #fff; position: relative; }
+  p { color: $yg-on-dark-muted; max-width: 60ch; margin: 1rem auto 0; position: relative; }
+}
+
+// Breadcrumbs.
+.yg-breadcrumbs {
+  font-size: 0.85rem;
+  color: $yg-muted;
+
+  a { color: $yg-muted; &:hover { color: $yg-ink; } }
+  .sep { margin: 0 0.4rem; opacity: 0.5; }
+  .current { color: $yg-ink; font-weight: 500; }
+}
+
+// Pagination.
+.yg-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 3rem;
+
+  .page-numbers {
+    display: inline-grid;
+    place-items: center;
+    min-width: 42px;
+    height: 42px;
+    padding: 0 0.6rem;
+    border: 1px solid $yg-border;
+    border-radius: $yg-radius-sm;
+    color: $yg-ink;
+    font-weight: 500;
+
+    &:hover { background: $yg-cream; }
+    &.current { background: $yg-accent; border-color: $yg-accent; }
+    &.dots { border-color: transparent; }
+  }
+}
+
+// Accordion (FAQ / job listings / careers).
+.yg-accordion {
+  .accordion-item {
+    border: 1px solid $yg-border;
+    border-radius: $yg-radius !important;
+    margin-bottom: 0.85rem;
+    overflow: hidden;
+    background: #fff;
+  }
+
+  .accordion-button {
+    font-family: $yg-font-display;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: $yg-ink;
+    padding: 1.1rem 1.3rem;
+
+    &:not(.collapsed) { background: $yg-cream; color: $yg-ink; box-shadow: none; }
+    &:focus { box-shadow: 0 0 0 3px rgba(246, 197, 0, 0.18); }
+    &::after { background-size: 1rem; }
+  }
+
+  .accordion-body { padding: 0 1.3rem 1.3rem; color: $yg-muted; }
+
+  .job-meta {
+    display: flex; flex-wrap: wrap; gap: 0.5rem;
+    font-size: 0.8rem; color: $yg-muted-200;
+  }
+}
+
+// Marquee (logo strip).
+.yg-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+
+  &__track {
+    display: flex;
+    gap: 3.5rem;
+    width: max-content;
+    animation: yg-marquee 32s linear infinite;
+  }
+
+  &:hover .yg-marquee__track { animation-play-state: paused; }
+
+  .yg-logo {
+    font-family: $yg-font-display;
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: $yg-muted-200;
+    white-space: nowrap;
+    opacity: 0.8;
+  }
+}
+
+@keyframes yg-marquee {
+  to { transform: translateX(-50%); }
+}
+
+// Reveal-on-scroll utility. Only hidden when JS is available (the <html> gets a
+// `yg-js` class early in the head), so content is always visible without JS.
+.yg-js .yg-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+
+  &.is-visible { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .yg-js .yg-reveal { opacity: 1; transform: none; transition: none; }
+}

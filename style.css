@@ -1,0 +1,25 @@
+/*!
+Theme Name: Young Globes
+Theme URI: https://youngglobes.com/
+Author: Young Globes
+Author URI: https://youngglobes.com/
+Description: Custom WordPress theme for Young Globes — a digital product studio. Built on Bootstrap 5 with an SCSS architecture, native Gutenberg blocks, a Resources custom post type, and Resource Type / Priority Topic taxonomies.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.5
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: youngglobes
+Tags: bootstrap, gutenberg, custom-blocks, block-styles, custom-post-types, translation-ready, full-width-template, two-columns
+
+Young Globes is distributed under the terms of the GNU GPL v2 or later.
+
+The compiled presentational styles live in assets/css/theme.css (built from
+assets/scss/). This file only carries the theme header WordPress requires plus
+a couple of editor-safe fallbacks.
+*/
+
+/* Minimal fallback so an unstyled load is still legible before theme.css loads. */
+:root { --yg-accent: #f6c500; }
+body { font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }

@@ -1,0 +1,84 @@
+// =============================================================================
+// Young Globes — main stylesheet entry point
+//
+// Architecture (7-1-ish):
+//   abstracts/  → tokens, mixins (no CSS output)
+//   vendor      → Bootstrap 5 (functions, variables, curated components)
+//   base/       → reset, root vars, typography
+//   layout/     → header, footer, grid
+//   components/ → buttons, cards, badges, forms, misc UI
+//   sections/   → page sections (hero, stats, cta, …)
+//   blocks/     → Gutenberg block front-end styles
+//
+// Build: `npm run build:css` (sass --load-path=node_modules).
+// =============================================================================
+
+// 1) Bootstrap functions must load before our variable overrides.
+@import "bootstrap/scss/functions";
+
+// 2) Our design tokens (override Bootstrap defaults that use !default).
+@import "abstracts/variables";
+
+// 3) Bootstrap variables, maps, mixins, utilities config.
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+
+// 4) Our mixins (need Bootstrap mixins available where used).
+@import "abstracts/mixins";
+
+// 5) Curated Bootstrap layer — only what the theme actually uses.
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/images";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/tables";
+@import "bootstrap/scss/forms";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/transitions";
+@import "bootstrap/scss/dropdown";
+@import "bootstrap/scss/nav";
+@import "bootstrap/scss/navbar";
+@import "bootstrap/scss/card";
+@import "bootstrap/scss/accordion";
+@import "bootstrap/scss/badge";
+@import "bootstrap/scss/alert";
+@import "bootstrap/scss/close";
+@import "bootstrap/scss/modal";
+@import "bootstrap/scss/offcanvas";
+@import "bootstrap/scss/spinners";
+@import "bootstrap/scss/helpers";
+@import "bootstrap/scss/utilities/api";
+
+// 6) Theme base.
+@import "base/root";
+@import "base/reset";
+@import "base/typography";
+
+// 7) Layout.
+@import "layout/grid";
+@import "layout/header";
+@import "layout/footer";
+
+// 8) Components.
+@import "components/buttons";
+@import "components/cards";
+@import "components/badges";
+@import "components/forms";
+@import "components/misc";
+
+// 9) Sections.
+@import "sections/hero";
+@import "sections/stats";
+@import "sections/cta";
+@import "sections/process";
+@import "sections/testimonials";
+@import "sections/content";
+@import "sections/resources";
+
+// 10) Gutenberg blocks.
+@import "blocks/blocks";

@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/section-heading",
+	"title": "Section Heading",
+	"category": "youngglobes",
+	"icon": "heading",
+	"description": "Eyebrow label, title and intro paragraph used above content sections.",
+	"keywords": [ "heading", "eyebrow", "title", "intro" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true }
+	},
+	"attributes": {
+		"eyebrow": { "type": "string", "default": "What we offer" },
+		"title": { "type": "string", "default": "Digital solutions that meet your business needs" },
+		"text": { "type": "string", "default": "Twelve disciplines under one roof — strategy, design, engineering and growth, delivered by one accountable team." },
+		"align": { "type": "string", "default": "center" }
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

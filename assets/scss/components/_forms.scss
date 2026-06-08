@@ -1,0 +1,67 @@
+// =============================================================================
+// Components › Forms
+// =============================================================================
+
+.yg-form {
+  .form-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: $yg-ink;
+    margin-bottom: 0.35rem;
+  }
+
+  .form-control,
+  .form-select {
+    border: 1px solid $yg-border-strong;
+    border-radius: $yg-radius-sm;
+    padding: 0.7rem 0.9rem;
+    background: #fff;
+
+    &:focus {
+      border-color: $yg-accent;
+      box-shadow: 0 0 0 3px rgba(246, 197, 0, 0.18);
+    }
+  }
+
+  textarea.form-control { min-height: 130px; resize: vertical; }
+}
+
+// Form card panels (contact page).
+.yg-form-card {
+  @include yg-surface(#fff);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.yg-contact-aside {
+  background: $yg-ink;
+  color: $yg-on-dark;
+  border-radius: $yg-radius-lg;
+  padding: clamp(1.75rem, 3vw, 2.5rem);
+
+  h3 { color: #fff; }
+  a { color: $yg-accent; }
+
+  .contact-block + .contact-block { margin-top: 1.25rem; }
+  .contact-block strong { display: block; color: #fff; }
+  .contact-block span { color: $yg-on-dark-muted; }
+}
+
+// Search form (used in widgets / archive).
+.yg-search {
+  display: flex;
+  gap: 0.5rem;
+
+  .form-control { flex: 1; }
+}
+
+// Comment form & WP defaults harmonisation.
+.comment-form input[type="text"],
+.comment-form input[type="email"],
+.comment-form input[type="url"],
+.comment-form textarea {
+  width: 100%;
+  border: 1px solid $yg-border-strong;
+  border-radius: $yg-radius-sm;
+  padding: 0.7rem 0.9rem;
+  margin-bottom: 1rem;
+}

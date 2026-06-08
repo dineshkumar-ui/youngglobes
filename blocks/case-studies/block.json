@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/case-studies",
+	"title": "Case Studies",
+	"category": "youngglobes",
+	"icon": "portfolio",
+	"description": "Grid of work / case-study media cards with category, title and summary.",
+	"keywords": [ "work", "case studies", "portfolio", "projects" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"columns": { "type": "number", "default": 3 },
+		"items": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "object" }
+		}
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

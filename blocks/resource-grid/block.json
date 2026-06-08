@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/resource-grid",
+	"title": "Resource Grid",
+	"category": "youngglobes",
+	"icon": "portfolio",
+	"description": "Query and display the latest Resources, optionally filtered by Resource Type or Priority Topic.",
+	"keywords": [ "resources", "cpt", "grid", "query" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"heading": { "type": "string", "default": "Latest resources" },
+		"count": { "type": "number", "default": 3 },
+		"columns": { "type": "number", "default": 3 },
+		"resourceType": { "type": "string", "default": "" },
+		"priorityTopic": { "type": "string", "default": "" },
+		"showFilters": { "type": "boolean", "default": false }
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

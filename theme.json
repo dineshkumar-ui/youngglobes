@@ -1,0 +1,73 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"appearanceTools": true,
+		"layout": {
+			"contentSize": "1140px",
+			"wideSize": "1240px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"custom": true,
+			"palette": [
+				{ "slug": "accent", "name": "Accent Yellow", "color": "#f6c500" },
+				{ "slug": "accent-dark", "name": "Accent Dark", "color": "#c99e00" },
+				{ "slug": "ink", "name": "Ink", "color": "#141417" },
+				{ "slug": "paper", "name": "Paper", "color": "#ffffff" },
+				{ "slug": "cream", "name": "Cream", "color": "#faf7ef" },
+				{ "slug": "muted", "name": "Muted", "color": "#6b6b73" }
+			]
+		},
+		"typography": {
+			"fluid": true,
+			"customFontSize": true,
+			"fontFamilies": [
+				{
+					"fontFamily": "\"Bricolage Grotesque\", \"DM Sans\", system-ui, sans-serif",
+					"slug": "display",
+					"name": "Display (Bricolage Grotesque)"
+				},
+				{
+					"fontFamily": "\"DM Sans\", system-ui, -apple-system, sans-serif",
+					"slug": "body",
+					"name": "Body (DM Sans)"
+				}
+			],
+			"fontSizes": [
+				{ "slug": "small", "size": "0.875rem", "name": "Small" },
+				{ "slug": "medium", "size": "1.05rem", "name": "Medium" },
+				{ "slug": "large", "size": "1.6rem", "name": "Large" },
+				{ "slug": "x-large", "size": "2.4rem", "name": "Extra Large" }
+			]
+		},
+		"spacing": {
+			"units": [ "px", "rem", "em", "vw", "%" ],
+			"padding": true,
+			"margin": true,
+			"blockGap": true
+		},
+		"custom": {
+			"radius": "16px"
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "#ffffff",
+			"text": "#1a1a1f"
+		},
+		"typography": {
+			"fontFamily": "\"DM Sans\", system-ui, -apple-system, sans-serif",
+			"lineHeight": "1.6"
+		},
+		"elements": {
+			"link": {
+				"color": { "text": "#141417" },
+				":hover": { "color": { "text": "#c99e00" } }
+			},
+			"h1": { "typography": { "fontFamily": "\"Bricolage Grotesque\", sans-serif" } },
+			"h2": { "typography": { "fontFamily": "\"Bricolage Grotesque\", sans-serif" } },
+			"h3": { "typography": { "fontFamily": "\"Bricolage Grotesque\", sans-serif" } }
+		}
+	}
+}

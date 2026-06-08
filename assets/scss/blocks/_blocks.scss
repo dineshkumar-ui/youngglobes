@@ -1,0 +1,32 @@
+// =============================================================================
+// Blocks › Gutenberg block front-end tweaks
+// Most block markup reuses the shared section/component styles above; this file
+// holds block-wrapper spacing and editor-parity helpers.
+// =============================================================================
+
+// Give stacked theme blocks consistent rhythm on pages/posts.
+.entry-content > .wp-block-youngglobes-hero,
+.entry-content > [class*="wp-block-youngglobes-"] {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+// Block: section heading wrapper.
+.wp-block-youngglobes-section-heading { @include yg-section; padding-bottom: 0; }
+
+// Block alignment-full sections get edge-to-edge backgrounds.
+.wp-block-youngglobes-cta-band.alignfull,
+.wp-block-youngglobes-stats.alignfull { margin-inline: 0; }
+
+// Resource grid block.
+.wp-block-youngglobes-resource-grid { @include yg-section; }
+
+// Block placeholder (editor / no content states).
+.yg-block-placeholder {
+  border: 1px dashed $yg-border-strong;
+  border-radius: $yg-radius;
+  padding: 2rem;
+  text-align: center;
+  color: $yg-muted;
+  background: $yg-cream;
+}

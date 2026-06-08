@@ -1,0 +1,60 @@
+// =============================================================================
+// Base › Reset / element defaults (layered on top of Bootstrap reboot)
+// =============================================================================
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: $yg-font-body;
+  color: $yg-text;
+  background: $yg-paper;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  transition: color 0.18s ease, opacity 0.18s ease, background-color 0.18s ease;
+}
+
+// Honor users who prefer reduced motion.
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+// WordPress alignment & admin-bar helpers.
+.alignwide  { max-width: 1140px; margin-inline: auto; }
+.alignfull  { width: 100%; }
+.screen-reader-text { @include yg-visually-hidden; }
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  z-index: 2000;
+  padding: 0.75rem 1.25rem;
+  background: $yg-ink;
+  color: #fff;
+  border-radius: 0 0 $yg-radius-sm 0;
+
+  &:focus {
+    left: 0;
+  }
+}

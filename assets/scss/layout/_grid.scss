@@ -1,0 +1,43 @@
+// =============================================================================
+// Layout › Section & grid helpers
+// =============================================================================
+
+.yg-section { @include yg-section; }
+
+.yg-section--cream { background: $yg-cream; }
+.yg-section--dark  { background: $yg-ink; color: $yg-on-dark; }
+.yg-section--tight { padding-top: clamp(2.5rem, 4vw, 4rem); padding-bottom: clamp(2.5rem, 4vw, 4rem); }
+
+.yg-section--dark {
+  h1, h2, h3, h4, h5, h6 { color: #fff; }
+  p { color: $yg-on-dark-muted; }
+  .yg-eyebrow { color: $yg-accent; }
+}
+
+// Section heading block (eyebrow + title + intro).
+.yg-section-head {
+  max-width: 640px;
+
+  &.is-center { margin-inline: auto; text-align: center; }
+
+  .yg-eyebrow { margin-bottom: 0.9rem; }
+  p { color: $yg-muted; margin-top: 0.85rem; margin-bottom: 0; }
+}
+
+// Generic equal-height card grid via Bootstrap rows is used in markup;
+// this is a fallback CSS grid utility for blocks.
+.yg-grid {
+  display: grid;
+  gap: 1.5rem;
+
+  &.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  &.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  &.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+  @media (max-width: 991.98px) {
+    &.cols-3, &.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 575.98px) {
+    &.cols-2, &.cols-3, &.cols-4 { grid-template-columns: 1fr; }
+  }
+}

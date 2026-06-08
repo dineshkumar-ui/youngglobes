@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/hero",
+	"title": "Hero",
+	"category": "youngglobes",
+	"icon": "cover-image",
+	"description": "Split hero with eyebrow, headline, sub-text, two CTAs and an optional media panel + stat badge.",
+	"keywords": [ "hero", "banner", "header" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "full" ],
+		"anchor": true
+	},
+	"attributes": {
+		"eyebrow": { "type": "string", "default": "Design · Build · Grow" },
+		"title": { "type": "string", "default": "Building what comes next for ambitious brands" },
+		"subtitle": { "type": "string", "default": "We exist to move your digital journey from strategy to launch — tell us where you want to go and we make it happen." },
+		"primaryLabel": { "type": "string", "default": "Discover our services" },
+		"primaryUrl": { "type": "string", "default": "#services" },
+		"secondaryLabel": { "type": "string", "default": "Get a quote" },
+		"secondaryUrl": { "type": "string", "default": "/contact/" },
+		"mediaId": { "type": "number", "default": 0 },
+		"mediaUrl": { "type": "string", "default": "" },
+		"badgeValue": { "type": "string", "default": "4.9" },
+		"badgeLabel": { "type": "string", "default": "Clutch rating · 300 reviews" },
+		"showMedia": { "type": "boolean", "default": true }
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,1231 @@
+# Copyright (C) 2026 Young Globes
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Young Globes 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/youngglobes\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-06-08T06:15:26+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: youngglobes\n"
+
+#. Theme Name of the theme
+#. Author of the theme
+#: style.css
+#: inc/blocks.php:28
+msgid "Young Globes"
+msgstr ""
+
+#. Theme URI of the theme
+#. Author URI of the theme
+#: style.css
+msgid "https://youngglobes.com/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Custom WordPress theme for Young Globes — a digital product studio. Built on Bootstrap 5 with an SCSS architecture, native Gutenberg blocks, a Resources custom post type, and Resource Type / Priority Topic taxonomies."
+msgstr ""
+
+#: 404.php:13
+msgid "Page not found"
+msgstr ""
+
+#: 404.php:14
+msgid "The page you were looking for has moved or never existed. Let’s get you back on track."
+msgstr ""
+
+#: 404.php:25
+msgid "Back to home"
+msgstr ""
+
+#: 404.php:29
+msgid "Browse resources"
+msgstr ""
+
+#: archive-resource.php:16
+#: inc/class-bootstrap-nav-walker.php:145
+#: inc/template-tags.php:180
+#: template-parts/footer/site-footer.php:80
+msgid "Resources"
+msgstr ""
+
+#: archive-resource.php:17
+msgid "Guides, reports, templates and playbooks to help you build, grow and ship."
+msgstr ""
+
+#: archive-resource.php:38
+#: taxonomy-resource_type.php:28
+msgid "All"
+msgstr ""
+
+#. translators: %s: number of resources.
+#: archive-resource.php:47
+#, php-format
+msgid "%s resource"
+msgid_plural "%s resources"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/case-studies/render.php:48
+msgid "View case study"
+msgstr ""
+
+#: blocks/cta-band/render.php:17
+msgid "Free first consultation"
+msgstr ""
+
+#: blocks/cta-band/render.php:18
+msgid "Senior team, no hand-offs"
+msgstr ""
+
+#: blocks/cta-band/render.php:19
+msgid "Fixed, transparent scope"
+msgstr ""
+
+#: blocks/feature-split/render.php:17
+msgid "Pipeline-driven strategy"
+msgstr ""
+
+#: blocks/feature-split/render.php:18
+msgid "Compounding content"
+msgstr ""
+
+#: blocks/feature-split/render.php:19
+msgid "Channel risk that pays"
+msgstr ""
+
+#: blocks/feature-split/render.php:20
+msgid "Clear, honest reporting"
+msgstr ""
+
+#: blocks/hero/render.php:74
+msgid "Average rating"
+msgstr ""
+
+#: blocks/logos/render.php:27
+msgid "Client logos"
+msgstr ""
+
+#: blocks/resource-grid/render.php:55
+msgid "Browse all"
+msgstr ""
+
+#: blocks/resource-grid/render.php:73
+msgid "No resources published yet. Add some under Resources → Add New."
+msgstr ""
+
+#: blocks/services-grid/render.php:56
+msgid "Learn more"
+msgstr ""
+
+#: blocks/testimonials/render.php:55
+#: assets/js/blocks-editor.js:373
+msgid "Testimonials"
+msgstr ""
+
+#. translators: %d: testimonial slide number.
+#: blocks/testimonials/render.php:58
+#, php-format
+msgid "Show testimonial %d"
+msgstr ""
+
+#. translators: %s: comment count.
+#: comments.php:25
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:46
+msgid "← Older"
+msgstr ""
+
+#: comments.php:47
+msgid "Newer →"
+msgstr ""
+
+#: comments.php:54
+msgid "Comments are closed."
+msgstr ""
+
+#: header.php:22
+msgid "Skip to content"
+msgstr ""
+
+#: inc/blocks.php:125
+msgid "Web Design & Development"
+msgstr ""
+
+#: inc/blocks.php:126
+msgid "UI/UX design and engineering for fast, accessible sites and custom web apps."
+msgstr ""
+
+#: inc/blocks.php:132
+msgid "Mobile App Development"
+msgstr ""
+
+#: inc/blocks.php:133
+msgid "Native and cross-platform apps that feel effortless on every device."
+msgstr ""
+
+#: inc/blocks.php:139
+msgid "E-commerce"
+msgstr ""
+
+#: inc/blocks.php:140
+msgid "Storefronts engineered to convert, from catalog to checkout."
+msgstr ""
+
+#: inc/blocks.php:146
+msgid "SEO & Content Marketing"
+msgstr ""
+
+#: inc/blocks.php:147
+msgid "Technical and on-page SEO plus a content engine that compounds."
+msgstr ""
+
+#: inc/blocks.php:153
+msgid "Digital Advertising (PPC)"
+msgstr ""
+
+#: inc/blocks.php:154
+msgid "Performance campaigns across search, social and programmatic."
+msgstr ""
+
+#: inc/blocks.php:160
+msgid "AI & Automation"
+msgstr ""
+
+#: inc/blocks.php:161
+msgid "Chatbots, AI content tooling and workflow automation wired into your stack."
+msgstr ""
+
+#: inc/blocks.php:169
+msgid "Years in business"
+msgstr ""
+
+#: inc/blocks.php:174
+msgid "Products shipped"
+msgstr ""
+
+#: inc/blocks.php:179
+msgid "Client retention"
+msgstr ""
+
+#: inc/blocks.php:184
+msgid "Specialists on the team"
+msgstr ""
+
+#: inc/blocks.php:190
+msgid "Northwind Commerce"
+msgstr ""
+
+#: inc/blocks.php:192
+msgid "A ground-up storefront rebuild that lifted conversion 38%."
+msgstr ""
+
+#: inc/blocks.php:195
+msgid "TechTrendz Ops Cloud"
+msgstr ""
+
+#: inc/blocks.php:197
+msgid "Real-time 360° operations dashboard for downstream teams."
+msgstr ""
+
+#: inc/blocks.php:200
+msgid "Sensor Systems Revamp"
+msgstr ""
+
+#: inc/blocks.php:202
+msgid "A legacy platform modernised, accessible and fast."
+msgstr ""
+
+#: inc/blocks.php:207
+msgid "Discover"
+msgstr ""
+
+#: inc/blocks.php:208
+msgid "We map your goals and constraints, and find where we add the most value."
+msgstr ""
+
+#: inc/blocks.php:211
+msgid "Prototype"
+msgstr ""
+
+#: inc/blocks.php:212
+msgid "A working proof on real inputs within weeks, so you can judge value early."
+msgstr ""
+
+#: inc/blocks.php:215
+msgid "Build & Integrate"
+msgstr ""
+
+#: inc/blocks.php:216
+msgid "Production-grade implementation wired into your stack, with monitoring."
+msgstr ""
+
+#: inc/blocks.php:219
+msgid "Optimise"
+msgstr ""
+
+#: inc/blocks.php:220
+msgid "We measure outcomes, refine and expand to the next opportunity."
+msgstr ""
+
+#: inc/blocks.php:225
+msgid "They rebuilt our storefront from the ground up and conversion climbed 38% in the first quarter. The team felt like an extension of ours, not an agency on the clock."
+msgstr ""
+
+#: inc/blocks.php:226
+msgid "Marcus Hale"
+msgstr ""
+
+#: inc/blocks.php:227
+msgid "VP Digital, Northwind Retail"
+msgstr ""
+
+#: inc/blocks.php:230
+msgid "They brought our platform back from the dead, modernised it at a fair price, and it just works now. We finally stopped firefighting and started shipping."
+msgstr ""
+
+#: inc/blocks.php:231
+msgid "Priya Anand"
+msgstr ""
+
+#: inc/blocks.php:232
+msgid "Founder, Sensor Systems"
+msgstr ""
+
+#: inc/blocks.php:235
+msgid "We needed AI automation wired into a CRM nobody wanted to touch. Young Globes scoped it, shipped it, and our support load dropped by half."
+msgstr ""
+
+#: inc/blocks.php:236
+msgid "David Okafor"
+msgstr ""
+
+#: inc/blocks.php:237
+msgid "COO, Quartstone"
+msgstr ""
+
+#: inc/class-bootstrap-nav-walker.php:129
+#: template-parts/footer/site-footer.php:39
+#: assets/js/blocks-editor.js:241
+msgid "Services"
+msgstr ""
+
+#: inc/class-bootstrap-nav-walker.php:133
+msgid "Work"
+msgstr ""
+
+#: inc/class-bootstrap-nav-walker.php:137
+msgid "About"
+msgstr ""
+
+#: inc/class-bootstrap-nav-walker.php:141
+msgid "Blog"
+msgstr ""
+
+#. translators: %s: sender name.
+#: inc/contact.php:49
+#, php-format
+msgid "New enquiry from %s"
+msgstr ""
+
+#: inc/contact.php:73
+msgid "Thanks — your message is on its way. We’ll be in touch shortly."
+msgstr ""
+
+#: inc/contact.php:75
+msgid "Sorry, something went wrong. Please check the required fields and try again."
+msgstr ""
+
+#: inc/customizer.php:22
+msgid "Young Globes — Contact"
+msgstr ""
+
+#: inc/customizer.php:29
+msgid "Helpline phone"
+msgstr ""
+
+#: inc/customizer.php:33
+#: page-templates/page-contact.php:132
+#: template-parts/footer/site-footer.php:94
+msgid "Email"
+msgstr ""
+
+#: inc/customizer.php:37
+msgid "Head office address"
+msgstr ""
+
+#: inc/customizer.php:41
+msgid "Footer blurb"
+msgstr ""
+
+#: inc/customizer.php:42
+#: template-parts/footer/site-footer.php:15
+msgid "A digital product studio moving brands from strategy to launch — design, engineering and growth under one roof."
+msgstr ""
+
+#: inc/customizer.php:45
+msgid "Copyright line"
+msgstr ""
+
+#: inc/customizer.php:46
+#: template-parts/footer/site-footer.php:103
+msgid "© 2026 Young Globes Technology Private Limited. All rights reserved."
+msgstr ""
+
+#: inc/customizer.php:73
+msgid "Young Globes — Social"
+msgstr ""
+
+#: inc/customizer.php:79
+msgid "LinkedIn URL"
+msgstr ""
+
+#: inc/customizer.php:80
+msgid "X / Twitter URL"
+msgstr ""
+
+#: inc/customizer.php:81
+msgid "Facebook URL"
+msgstr ""
+
+#: inc/customizer.php:82
+msgid "Behance URL"
+msgstr ""
+
+#: inc/customizer.php:108
+msgid "Young Globes — Header CTA"
+msgstr ""
+
+#: inc/customizer.php:115
+#: template-parts/header/site-header.php:12
+msgid "Get a Quote"
+msgstr ""
+
+#: inc/customizer.php:122
+msgid "CTA button label"
+msgstr ""
+
+#: inc/customizer.php:137
+msgid "CTA button URL"
+msgstr ""
+
+#: inc/post-types.php:20
+msgctxt "Post type general name"
+msgid "Resources"
+msgstr ""
+
+#: inc/post-types.php:21
+msgctxt "Post type singular name"
+msgid "Resource"
+msgstr ""
+
+#: inc/post-types.php:22
+msgctxt "Admin Menu text"
+msgid "Resources"
+msgstr ""
+
+#: inc/post-types.php:23
+msgctxt "Add New on Toolbar"
+msgid "Resource"
+msgstr ""
+
+#: inc/post-types.php:24
+msgid "Add New"
+msgstr ""
+
+#: inc/post-types.php:25
+msgid "Add New Resource"
+msgstr ""
+
+#: inc/post-types.php:26
+msgid "New Resource"
+msgstr ""
+
+#: inc/post-types.php:27
+msgid "Edit Resource"
+msgstr ""
+
+#: inc/post-types.php:28
+msgid "View Resource"
+msgstr ""
+
+#: inc/post-types.php:29
+msgid "All Resources"
+msgstr ""
+
+#: inc/post-types.php:30
+msgid "Search Resources"
+msgstr ""
+
+#: inc/post-types.php:31
+msgid "Parent Resources:"
+msgstr ""
+
+#: inc/post-types.php:32
+msgid "No resources found."
+msgstr ""
+
+#: inc/post-types.php:33
+msgid "No resources found in Trash."
+msgstr ""
+
+#: inc/post-types.php:34
+msgid "Resource Cover"
+msgstr ""
+
+#: inc/post-types.php:35
+msgid "Set resource cover"
+msgstr ""
+
+#: inc/post-types.php:36
+msgid "Remove resource cover"
+msgstr ""
+
+#: inc/post-types.php:37
+msgid "Use as resource cover"
+msgstr ""
+
+#: inc/post-types.php:38
+msgid "Resource Archives"
+msgstr ""
+
+#: inc/post-types.php:39
+msgid "Resource published."
+msgstr ""
+
+#: inc/post-types.php:40
+msgid "Resource updated."
+msgstr ""
+
+#: inc/post-types.php:45
+msgid "Guides, reports, templates and other downloadable knowledge."
+msgstr ""
+
+#: inc/post-types.php:77
+msgid "Read / watch time"
+msgstr ""
+
+#: inc/post-types.php:78
+msgid "Download / CTA URL"
+msgstr ""
+
+#: inc/post-types.php:79
+msgid "Download / CTA label"
+msgstr ""
+
+#: inc/setup.php:49
+msgid "Primary Menu"
+msgstr ""
+
+#: inc/setup.php:50
+msgid "Footer — Services"
+msgstr ""
+
+#: inc/setup.php:51
+msgid "Footer — Company"
+msgstr ""
+
+#: inc/setup.php:52
+msgid "Legal Menu"
+msgstr ""
+
+#: inc/setup.php:72
+msgid "Accent Yellow"
+msgstr ""
+
+#: inc/setup.php:77
+msgid "Ink"
+msgstr ""
+
+#: inc/setup.php:82
+msgid "Cream"
+msgstr ""
+
+#: inc/setup.php:87
+msgid "Paper"
+msgstr ""
+
+#: inc/setup.php:92
+msgid "Muted"
+msgstr ""
+
+#: inc/setup.php:107
+msgid "Blog Sidebar"
+msgstr ""
+
+#: inc/setup.php:109
+msgid "Appears on the blog and single posts."
+msgstr ""
+
+#: inc/setup.php:118
+msgid "Footer CTA"
+msgstr ""
+
+#: inc/setup.php:120
+msgid "Optional widget area shown above the footer."
+msgstr ""
+
+#: inc/taxonomies.php:21
+msgctxt "taxonomy general name"
+msgid "Resource Types"
+msgstr ""
+
+#: inc/taxonomies.php:22
+msgctxt "taxonomy singular name"
+msgid "Resource Type"
+msgstr ""
+
+#: inc/taxonomies.php:23
+msgid "Search Resource Types"
+msgstr ""
+
+#: inc/taxonomies.php:24
+msgid "All Resource Types"
+msgstr ""
+
+#: inc/taxonomies.php:25
+msgid "Parent Resource Type"
+msgstr ""
+
+#: inc/taxonomies.php:26
+msgid "Parent Resource Type:"
+msgstr ""
+
+#: inc/taxonomies.php:27
+msgid "Edit Resource Type"
+msgstr ""
+
+#: inc/taxonomies.php:28
+msgid "Update Resource Type"
+msgstr ""
+
+#: inc/taxonomies.php:29
+msgid "Add New Resource Type"
+msgstr ""
+
+#: inc/taxonomies.php:30
+msgid "New Resource Type Name"
+msgstr ""
+
+#: inc/taxonomies.php:31
+msgid "Resource Types"
+msgstr ""
+
+#: inc/taxonomies.php:32
+msgid "← Back to Resource Types"
+msgstr ""
+
+#: inc/taxonomies.php:40
+msgid "The format of a resource — guide, report, template, webinar, etc."
+msgstr ""
+
+#: inc/taxonomies.php:57
+msgctxt "taxonomy general name"
+msgid "Priority Topics"
+msgstr ""
+
+#: inc/taxonomies.php:58
+msgctxt "taxonomy singular name"
+msgid "Priority Topic"
+msgstr ""
+
+#: inc/taxonomies.php:59
+msgid "Search Priority Topics"
+msgstr ""
+
+#: inc/taxonomies.php:60
+msgid "Popular Priority Topics"
+msgstr ""
+
+#: inc/taxonomies.php:61
+msgid "All Priority Topics"
+msgstr ""
+
+#: inc/taxonomies.php:62
+msgid "Edit Priority Topic"
+msgstr ""
+
+#: inc/taxonomies.php:63
+msgid "Update Priority Topic"
+msgstr ""
+
+#: inc/taxonomies.php:64
+msgid "Add New Priority Topic"
+msgstr ""
+
+#: inc/taxonomies.php:65
+msgid "New Priority Topic Name"
+msgstr ""
+
+#: inc/taxonomies.php:66
+msgid "Separate topics with commas"
+msgstr ""
+
+#: inc/taxonomies.php:67
+msgid "Add or remove topics"
+msgstr ""
+
+#: inc/taxonomies.php:68
+msgid "Choose from the most used topics"
+msgstr ""
+
+#: inc/taxonomies.php:69
+msgid "No priority topics found."
+msgstr ""
+
+#: inc/taxonomies.php:70
+msgid "Priority Topics"
+msgstr ""
+
+#: inc/taxonomies.php:78
+msgid "The strategic theme a resource speaks to — SEO, AI, e-commerce, etc."
+msgstr ""
+
+#: inc/template-tags.php:109
+msgid "by"
+msgstr ""
+
+#. translators: %d: number of minutes.
+#: inc/template-tags.php:127
+#, php-format
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/template-tags.php:160
+msgid "← Prev"
+msgstr ""
+
+#: inc/template-tags.php:161
+msgid "Next →"
+msgstr ""
+
+#: inc/template-tags.php:162
+msgid "Posts navigation"
+msgstr ""
+
+#: inc/template-tags.php:175
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/template-tags.php:176
+msgid "Home"
+msgstr ""
+
+#: inc/template-tags.php:187
+#: searchform.php:17
+msgid "Search"
+msgstr ""
+
+#: index.php:16
+msgid "Insights & ideas"
+msgstr ""
+
+#: index.php:17
+msgid "Field notes on building, growing and shipping on the modern web."
+msgstr ""
+
+#. Template Name of the theme
+#: template-parts/footer/site-footer.php:77
+msgid "Careers"
+msgstr ""
+
+#: page-templates/page-careers.php:22
+msgid "Join an innovative team transforming how businesses operate with smart, future-ready solutions."
+msgstr ""
+
+#: page-templates/page-careers.php:39
+msgid "Team Collaboration"
+msgstr ""
+
+#: page-templates/page-careers.php:40
+msgid "A well-bonded, encouraging team that values one another and is committed to delivering excellence."
+msgstr ""
+
+#: page-templates/page-careers.php:44
+msgid "Evaluative Thinking"
+msgstr ""
+
+#: page-templates/page-careers.php:45
+msgid "Space to explore your skills in fresh perspective and reach meaningful career growth."
+msgstr ""
+
+#: page-templates/page-careers.php:49
+msgid "Balanced Lifestyle"
+msgstr ""
+
+#: page-templates/page-careers.php:50
+msgid "Take a break whenever you need — we bring the tech savvy and the human side together seamlessly."
+msgstr ""
+
+#: page-templates/page-careers.php:54
+msgid "Learning Culture"
+msgstr ""
+
+#: page-templates/page-careers.php:55
+msgid "A workplace that constantly reminds you learning should always stay on your to-do list."
+msgstr ""
+
+#: page-templates/page-careers.php:59
+msgid "Workplace Growth"
+msgstr ""
+
+#: page-templates/page-careers.php:60
+msgid "A flat structure where talent, influential moves drive something significant."
+msgstr ""
+
+#: page-templates/page-careers.php:64
+msgid "Proactive Ownership"
+msgstr ""
+
+#: page-templates/page-careers.php:65
+msgid "We create opportunities for you to explore, excel and think beyond the usual boundaries."
+msgstr ""
+
+#: page-templates/page-careers.php:72
+msgid "Senior Business Development Executive (IT Services)"
+msgstr ""
+
+#: page-templates/page-careers.php:74
+msgid "We are looking for a Senior Business Development Executive (3+ years) with team-leadership skills to drive business growth, generate leads and lead a smart team targeting the US market."
+msgstr ""
+
+#: page-templates/page-careers.php:77
+msgid "Python Developer (FastAPI)"
+msgstr ""
+
+#: page-templates/page-careers.php:79
+msgid "Build and maintain high-performance APIs and services with FastAPI, working closely with our product and data teams."
+msgstr ""
+
+#: page-templates/page-careers.php:82
+msgid "Drupal Developer"
+msgstr ""
+
+#: page-templates/page-careers.php:84
+msgid "Design, build and maintain Drupal sites and modules for enterprise clients across multiple regions."
+msgstr ""
+
+#: page-templates/page-careers.php:92
+msgid "Life at Young Globes"
+msgstr ""
+
+#: page-templates/page-careers.php:93
+msgid "What you get"
+msgstr ""
+
+#: page-templates/page-careers.php:94
+msgid "A few of the things that make Young Globes a genuinely good place to do your best work."
+msgstr ""
+
+#: page-templates/page-careers.php:113
+msgid "Open roles"
+msgstr ""
+
+#: page-templates/page-careers.php:114
+msgid "Join the team"
+msgstr ""
+
+#: page-templates/page-careers.php:132
+msgid "Apply now"
+msgstr ""
+
+#. Template Name of the theme
+#: template-parts/footer/site-footer.php:82
+msgid "Contact"
+msgstr ""
+
+#: page-templates/page-contact.php:22
+msgid "We’d love to hear from you. Pick the nearest office, or send us a message below."
+msgstr ""
+
+#: page-templates/page-contact.php:38
+msgid "India"
+msgstr ""
+
+#: page-templates/page-contact.php:39
+msgid "110, 3rd Floor, Grand CAG Central, 707, Avinashi Road, Behind SBT Tata, Nava India, Coimbatore, Tamil Nadu 641004."
+msgstr ""
+
+#: page-templates/page-contact.php:43
+msgid "United States"
+msgstr ""
+
+#: page-templates/page-contact.php:44
+msgid "244 Fifth Avenue, Suite #2086, New York, NY 10001."
+msgstr ""
+
+#: page-templates/page-contact.php:48
+msgid "United Kingdom"
+msgstr ""
+
+#: page-templates/page-contact.php:49
+msgid "Reach us by phone — our team operates remotely."
+msgstr ""
+
+#: page-templates/page-contact.php:58
+#: template-parts/footer/site-footer.php:89
+msgid "Get in touch"
+msgstr ""
+
+#: page-templates/page-contact.php:59
+msgid "Get in touch with us"
+msgstr ""
+
+#: page-templates/page-contact.php:82
+msgid "Send us a message"
+msgstr ""
+
+#: page-templates/page-contact.php:90
+msgid "Leave this field empty"
+msgstr ""
+
+#: page-templates/page-contact.php:97
+msgid "Name *"
+msgstr ""
+
+#: page-templates/page-contact.php:101
+msgid "Email *"
+msgstr ""
+
+#: page-templates/page-contact.php:105
+msgid "Phone number"
+msgstr ""
+
+#: page-templates/page-contact.php:109
+#: template-parts/footer/site-footer.php:62
+msgid "Company"
+msgstr ""
+
+#: page-templates/page-contact.php:113
+msgid "Message *"
+msgstr ""
+
+#: page-templates/page-contact.php:118
+msgid "Send Message"
+msgstr ""
+
+#: page-templates/page-contact.php:128
+msgid "Let’s talk"
+msgstr ""
+
+#: page-templates/page-contact.php:129
+msgid "Have an RFP or project specs? Email us or reach any of our offices directly by phone."
+msgstr ""
+
+#. translators: %s: search query.
+#: search.php:17
+#, php-format
+msgid "Search: %s"
+msgstr ""
+
+#. translators: %s: number of results.
+#: search.php:20
+#, php-format
+msgid "%s result found"
+msgid_plural "%s results found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: searchform.php:15
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:16
+msgid "Search…"
+msgstr ""
+
+#: sidebar.php:16
+msgid "Blog sidebar"
+msgstr ""
+
+#: single-resource.php:55
+msgid "Related resources"
+msgstr ""
+
+#: single.php:23
+msgid "Previous"
+msgstr ""
+
+#: single.php:24
+msgid "Next"
+msgstr ""
+
+#: single.php:56
+msgid "More from the blog"
+msgstr ""
+
+#: taxonomy-priority_topic.php:19
+msgid "Resources tagged with this priority topic."
+msgstr ""
+
+#: taxonomy-priority_topic.php:28
+msgid "All resources"
+msgstr ""
+
+#: taxonomy-resource_type.php:19
+msgid "Resources of this type."
+msgstr ""
+
+#: template-parts/content/content-none.php:13
+msgid "Nothing found"
+msgstr ""
+
+#: template-parts/content/content-none.php:16
+msgid "Sorry, nothing matched your search. Try different keywords."
+msgstr ""
+
+#: template-parts/content/content-none.php:19
+msgid "It looks like nothing was found here yet."
+msgstr ""
+
+#: template-parts/content/content-page.php:19
+#: template-parts/content/content-resource.php:44
+#: template-parts/content/content-single.php:38
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/content/content-page.php:30
+msgid "Edit page"
+msgstr ""
+
+#: template-parts/content/content-resource.php:54
+msgid "About this resource"
+msgstr ""
+
+#: template-parts/content/content-resource.php:57
+msgid "Type"
+msgstr ""
+
+#: template-parts/content/content-resource.php:70
+msgid "Priority Topic"
+msgstr ""
+
+#: template-parts/content/content-resource.php:82
+msgid "Published"
+msgstr ""
+
+#: template-parts/content/content-resource.php:88
+msgid "Download"
+msgstr ""
+
+#. translators: %s: author name.
+#: template-parts/content/content-single.php:53
+#, php-format
+msgid "Written by %s"
+msgstr ""
+
+#: template-parts/content/content.php:29
+msgid "Read more"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:76
+msgid "About us"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:78
+msgid "Insights"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:91
+msgid "Helpline"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:97
+msgid "Head office"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:115
+msgid "Privacy Policy"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:115
+msgid "Terms & conditions"
+msgstr ""
+
+#: template-parts/header/site-header.php:17
+msgid "Primary"
+msgstr ""
+
+#: template-parts/header/site-header.php:50
+msgid "Open menu"
+msgstr ""
+
+#: template-parts/header/site-header.php:58
+msgid "Site menu"
+msgstr ""
+
+#: template-parts/header/site-header.php:61
+msgid "Close"
+msgstr ""
+
+#: assets/js/blocks-editor.js:75
+msgid "Replace image"
+msgstr ""
+
+#: assets/js/blocks-editor.js:76
+msgid "Select image"
+msgstr ""
+
+#: assets/js/blocks-editor.js:103
+msgid "Content"
+msgstr ""
+
+#: assets/js/blocks-editor.js:127
+#: assets/js/blocks-editor.js:165
+#: assets/js/blocks-editor.js:277
+#: assets/js/blocks-editor.js:341
+msgid "Eyebrow"
+msgstr ""
+
+#: assets/js/blocks-editor.js:128
+#: assets/js/blocks-editor.js:278
+#: assets/js/blocks-editor.js:342
+msgid "Title"
+msgstr ""
+
+#: assets/js/blocks-editor.js:129
+msgid "Intro text"
+msgstr ""
+
+#: assets/js/blocks-editor.js:131
+msgid "Alignment"
+msgstr ""
+
+#: assets/js/blocks-editor.js:134
+msgid "Center"
+msgstr ""
+
+#: assets/js/blocks-editor.js:135
+#: assets/js/blocks-editor.js:300
+msgid "Left"
+msgstr ""
+
+#: assets/js/blocks-editor.js:166
+msgid "Headline"
+msgstr ""
+
+#: assets/js/blocks-editor.js:167
+msgid "Sub-text"
+msgstr ""
+
+#: assets/js/blocks-editor.js:168
+#: assets/js/blocks-editor.js:344
+msgid "Primary button"
+msgstr ""
+
+#: assets/js/blocks-editor.js:169
+#: assets/js/blocks-editor.js:345
+msgid "Primary URL"
+msgstr ""
+
+#: assets/js/blocks-editor.js:170
+#: assets/js/blocks-editor.js:346
+msgid "Secondary button"
+msgstr ""
+
+#: assets/js/blocks-editor.js:171
+#: assets/js/blocks-editor.js:347
+msgid "Secondary URL"
+msgstr ""
+
+#: assets/js/blocks-editor.js:173
+msgid "Show media panel"
+msgstr ""
+
+#: assets/js/blocks-editor.js:181
+#: assets/js/blocks-editor.js:293
+msgid "Badge value"
+msgstr ""
+
+#: assets/js/blocks-editor.js:182
+#: assets/js/blocks-editor.js:294
+msgid "Badge label"
+msgstr ""
+
+#: assets/js/blocks-editor.js:197
+msgid "Stats"
+msgstr ""
+
+#: assets/js/blocks-editor.js:211
+#: assets/js/blocks-editor.js:391
+msgid "Heading"
+msgstr ""
+
+#: assets/js/blocks-editor.js:213
+msgid "Logo names (one per line)"
+msgstr ""
+
+#: assets/js/blocks-editor.js:240
+msgid "Leave items empty to show the default service set, or add your own below."
+msgstr ""
+
+#: assets/js/blocks-editor.js:256
+msgid "Case studies"
+msgstr ""
+
+#: assets/js/blocks-editor.js:279
+#: assets/js/blocks-editor.js:343
+msgid "Text"
+msgstr ""
+
+#: assets/js/blocks-editor.js:281
+#: assets/js/blocks-editor.js:349
+msgid "Checklist (one per line)"
+msgstr ""
+
+#: assets/js/blocks-editor.js:296
+msgid "Media side"
+msgstr ""
+
+#: assets/js/blocks-editor.js:299
+msgid "Right"
+msgstr ""
+
+#: assets/js/blocks-editor.js:321
+msgid "Steps"
+msgstr ""
+
+#: assets/js/blocks-editor.js:372
+msgid "Leave empty to show sample testimonials."
+msgstr ""
+
+#: assets/js/blocks-editor.js:393
+msgid "Number of resources"
+msgstr ""
+
+#: assets/js/blocks-editor.js:403
+msgid "Filter: Resource Type slug"
+msgstr ""
+
+#: assets/js/blocks-editor.js:404
+msgid "Filter: Priority Topic slug"
+msgstr ""
+
+#: assets/js/blocks-editor.js:415
+msgid "Tone"
+msgstr ""
+
+#: assets/js/blocks-editor.js:427
+msgid "Columns"
+msgstr ""
+
+#: assets/js/blocks-editor.js:476
+msgid "Remove"
+msgstr ""
+
+#: assets/js/blocks-editor.js:495
+msgid "Add item"
+msgstr ""

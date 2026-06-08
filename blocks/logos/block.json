@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/logos",
+	"title": "Logo Marquee",
+	"category": "youngglobes",
+	"icon": "images-alt2",
+	"description": "An auto-scrolling strip of client / partner names with an intro line.",
+	"keywords": [ "logos", "clients", "marquee", "trusted" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"heading": { "type": "string", "default": "Trusted by 500+ teams building on the modern web" },
+		"names": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "string" }
+		}
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

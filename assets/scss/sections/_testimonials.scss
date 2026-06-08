@@ -1,0 +1,72 @@
+// =============================================================================
+// Sections › Testimonials
+// =============================================================================
+
+.yg-testimonials {
+  &__panel {
+    background: $yg-ink;
+    color: $yg-on-dark;
+    border-radius: $yg-radius-lg;
+    padding: clamp(2rem, 5vw, 4rem);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  &__stars { justify-content: center; margin-bottom: 1.5rem; }
+
+  &__quote {
+    font-family: $yg-font-display;
+    font-weight: 500;
+    @include yg-fluid(font-size, 1.3rem, 1.9rem);
+    line-height: 1.4;
+    color: #fff;
+    max-width: 30ch;
+    margin: 0 auto 1.75rem;
+  }
+
+  &__person {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+    strong { display: block; color: #fff; }
+    span { color: $yg-on-dark-muted; font-size: 0.88rem; }
+  }
+
+  &__dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 2rem;
+
+    button {
+      width: 9px; height: 9px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(255, 255, 255, 0.3);
+      padding: 0;
+
+      &.is-active { background: $yg-accent; width: 22px; border-radius: 5px; }
+    }
+  }
+
+  &__slide { display: none; &.is-active { display: block; } }
+}
+
+// Single testimonial card grid variant.
+.yg-quote-card {
+  @include yg-surface(#fff);
+  padding: 1.75rem;
+  height: 100%;
+
+  blockquote { font-size: 1.02rem; line-height: 1.55; color: $yg-text; margin: 0 0 1.25rem; }
+
+  .yg-quote-card__person {
+    display: flex; align-items: center; gap: 0.75rem;
+    img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+    strong { display: block; }
+    span { color: $yg-muted; font-size: 0.85rem; }
+  }
+}

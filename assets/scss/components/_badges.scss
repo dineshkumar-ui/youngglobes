@@ -1,0 +1,55 @@
+// =============================================================================
+// Components › Badges, chips & pills
+// =============================================================================
+
+.yg-chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: $yg-text;
+  background: $yg-cream-200;
+  border: 1px solid transparent;
+  padding: 0.28rem 0.6rem;
+  border-radius: $yg-radius-pill;
+  line-height: 1;
+}
+
+.yg-tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: $yg-ink;
+  background: $yg-accent;
+  padding: 0.3rem 0.7rem;
+  border-radius: $yg-radius-pill;
+}
+
+// Checklist row (used in feature blocks & CTA bands).
+.yg-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  color: $yg-text;
+
+  .yg-check__mark {
+    flex: 0 0 20px;
+    width: 20px; height: 20px;
+    display: grid; place-items: center;
+    border-radius: 50%;
+    background: $yg-accent;
+    color: $yg-ink;
+    margin-top: 1px;
+  }
+}
+
+.yg-section--dark .yg-check { color: $yg-on-dark; }
+
+// Star rating row.
+.yg-stars {
+  display: inline-flex;
+  gap: 2px;
+  color: $yg-accent;
+}

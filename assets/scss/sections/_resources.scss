@@ -1,0 +1,84 @@
+// =============================================================================
+// Sections › Resources (custom post type) archive + single
+// =============================================================================
+
+.yg-resource-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+// Term filter pills.
+.yg-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.45rem 0.95rem;
+    border: 1px solid $yg-border;
+    border-radius: $yg-radius-pill;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: $yg-ink;
+    background: #fff;
+
+    &:hover { background: $yg-cream; }
+    &.is-active { background: $yg-ink; border-color: $yg-ink; color: #fff; }
+  }
+}
+
+// Resource card.
+.yg-resource-card {
+  @include yg-surface(#fff);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover { transform: translateY(-4px); box-shadow: $yg-shadow; }
+
+  &__media {
+    aspect-ratio: 16 / 9;
+    background: linear-gradient(135deg, #2c2c33, #15151a);
+    overflow: hidden;
+    position: relative;
+
+    img { width: 100%; height: 100%; object-fit: cover; }
+  }
+
+  &__type {
+    position: absolute;
+    top: 0.85rem; left: 0.85rem;
+  }
+
+  &__body { padding: 1.25rem 1.4rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
+  &__title { font-size: 1.12rem; margin-bottom: 0.5rem; @include yg-clamp(2); }
+  &__excerpt { color: $yg-muted; font-size: 0.92rem; margin-bottom: 1rem; @include yg-clamp(2); }
+
+  &__meta {
+    margin-top: auto;
+    display: flex; flex-wrap: wrap; gap: 0.4rem;
+  }
+}
+
+// Single resource layout.
+.single-resource {
+  .resource-aside {
+    @include yg-surface($yg-cream);
+    padding: 1.5rem;
+    position: sticky;
+    top: calc(#{$yg-nav-height} + 1.5rem);
+
+    h4 { font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: $yg-muted-200; margin-bottom: 0.75rem; }
+    dl { margin: 0; }
+    dt { font-size: 0.78rem; color: $yg-muted-200; text-transform: uppercase; letter-spacing: 0.06em; margin-top: 1rem; }
+    dd { margin: 0.25rem 0 0; font-weight: 500; }
+  }
+}

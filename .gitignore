@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build scratch / extraction artifacts (not part of the theme)
+_extracted/
+_decoded/
+_rendered/
+_resources/
+_shots/
+*.py
+render.js
+shot.js
+site.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Keep compiled CSS in the repo so the theme works without a build step,
+# but ignore source maps if generated.
+assets/css/*.map

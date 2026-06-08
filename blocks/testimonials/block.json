@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/testimonials",
+	"title": "Testimonials",
+	"category": "youngglobes",
+	"icon": "format-quote",
+	"description": "Dark testimonial slider with star rating, quote and author.",
+	"keywords": [ "testimonials", "quotes", "reviews", "slider" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "object" }
+		}
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

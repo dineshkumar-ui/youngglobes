@@ -1,0 +1,42 @@
+// =============================================================================
+// Editor stylesheet — loaded inside the block editor (add_editor_style) so the
+// custom blocks render with brand typography, colours and component styles.
+// =============================================================================
+
+@import "bootstrap/scss/functions";
+@import "abstracts/variables";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "abstracts/mixins";
+
+// Minimal Bootstrap surface needed for block previews.
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/buttons";
+
+@import "base/root";
+@import "base/typography";
+
+@import "components/buttons";
+@import "components/cards";
+@import "components/badges";
+@import "components/misc";
+
+@import "sections/hero";
+@import "sections/stats";
+@import "sections/cta";
+@import "sections/process";
+@import "sections/testimonials";
+@import "sections/resources";
+
+@import "blocks/blocks";
+
+// Editor canvas tweaks.
+.editor-styles-wrapper {
+  font-family: $yg-font-body;
+  background: $yg-paper;
+}
+
+// Keep full-width blocks readable in the constrained editor canvas.
+.wp-block { max-width: 1140px; }

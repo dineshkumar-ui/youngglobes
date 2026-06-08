@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "youngglobes/services-grid",
+	"title": "Services Grid",
+	"category": "youngglobes",
+	"icon": "screenoptions",
+	"description": "Responsive grid of service cards with icon, category, description and tech chips.",
+	"keywords": [ "services", "grid", "cards", "offer" ],
+	"textdomain": "youngglobes",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"attributes": {
+		"columns": { "type": "number", "default": 3 },
+		"tone": { "type": "string", "default": "cream" },
+		"items": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "object" }
+		}
+	},
+	"editorScript": "youngglobes-blocks",
+	"render": "file:./render.php"
+}

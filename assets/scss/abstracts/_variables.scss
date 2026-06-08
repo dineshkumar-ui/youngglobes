@@ -1,0 +1,88 @@
+// =============================================================================
+// Abstracts › Variables
+// Design tokens for the Young Globes theme. These also feed Bootstrap's
+// variable system (see main.scss) so the framework inherits the brand palette.
+// =============================================================================
+
+// -- Brand palette ------------------------------------------------------------
+$yg-accent:        #f6c500;   // signature yellow
+$yg-accent-600:    #e3b400;
+$yg-accent-700:    #c99e00;
+$yg-accent-soft:   #fff4cc;
+
+$yg-ink:           #141417;   // near-black used on dark sections / display type
+$yg-ink-800:       #1d1d22;
+$yg-ink-700:       #2a2a31;
+
+$yg-paper:         #ffffff;   // default page background
+$yg-cream:         #faf7ef;   // alternating soft section background
+$yg-cream-200:     #f4eede;   // deeper cream / card wells on cream
+
+$yg-text:          #1a1a1f;   // primary body text
+$yg-muted:         #6b6b73;   // secondary text
+$yg-muted-200:     #9a9aa2;   // tertiary / meta text
+$yg-border:        rgba(20, 20, 23, 0.10);
+$yg-border-strong: rgba(20, 20, 23, 0.16);
+
+// On-dark variants
+$yg-on-dark:       #f4f4f5;
+$yg-on-dark-muted: rgba(244, 244, 245, 0.66);
+$yg-on-dark-border:rgba(255, 255, 255, 0.12);
+
+// -- Typography ---------------------------------------------------------------
+$yg-font-display: "Bricolage Grotesque", "DM Sans", system-ui, -apple-system,
+                  "Segoe UI", Roboto, sans-serif;
+$yg-font-body:    "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+// -- Radii & shadows ----------------------------------------------------------
+$yg-radius-sm: 10px;
+$yg-radius:    16px;
+$yg-radius-lg: 24px;
+$yg-radius-pill: 999px;
+
+$yg-shadow-sm: 0 1px 2px rgba(20, 20, 23, 0.06);
+$yg-shadow:    0 8px 30px rgba(20, 20, 23, 0.08);
+$yg-shadow-lg: 0 24px 60px rgba(20, 20, 23, 0.14);
+
+// -- Layout -------------------------------------------------------------------
+$yg-section-y: clamp(3.5rem, 7vw, 7rem);  // vertical rhythm for sections
+$yg-nav-height: 76px;
+
+// =============================================================================
+// Bootstrap overrides — feed brand tokens into the framework before it loads.
+// =============================================================================
+$primary:    $yg-accent;
+$dark:       $yg-ink;
+$body-color: $yg-text;
+$body-bg:    $yg-paper;
+
+$font-family-sans-serif: $yg-font-body;
+$headings-font-family:   $yg-font-display;
+$headings-font-weight:   600;
+$headings-color:         $yg-ink;
+
+$border-radius:    $yg-radius-sm;
+$border-radius-sm: 8px;
+$border-radius-lg: $yg-radius;
+$border-radius-xl: $yg-radius-lg;
+
+$border-color: $yg-border;
+
+$enable-negative-margins: true;
+$enable-shadows: false;
+
+$grid-gutter-width: 1.75rem;
+
+// Container max-widths — keep content tight like the source design.
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px,
+  xxl: 1240px,
+);
+
+// Link styling
+$link-color: $yg-ink;
+$link-decoration: none;
+$link-hover-color: $yg-accent-700;

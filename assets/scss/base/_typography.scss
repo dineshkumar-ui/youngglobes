@@ -1,0 +1,53 @@
+// =============================================================================
+// Base › Typography
+// =============================================================================
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: $yg-font-display;
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: $yg-ink;
+}
+
+h1, .h1 { @include yg-fluid(font-size, 2.4rem, 4rem); }
+h2, .h2 { @include yg-fluid(font-size, 1.9rem, 2.9rem); }
+h3, .h3 { @include yg-fluid(font-size, 1.3rem, 1.6rem); letter-spacing: -0.01em; }
+
+p { line-height: 1.6; }
+
+.lead {
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  line-height: 1.6;
+  color: $yg-muted;
+}
+
+.text-muted-2 { color: $yg-muted-200 !important; }
+.text-ink     { color: $yg-ink !important; }
+
+// Eyebrow / kicker label used above section titles.
+.yg-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: $yg-font-body;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: $yg-accent-700;
+
+  &::before {
+    content: "";
+    width: 18px;
+    height: 2px;
+    background: $yg-accent;
+    border-radius: 2px;
+  }
+
+  &.is-center::before { display: none; }
+}
+
+// Accent text run inside display headings.
+.yg-accent-text { color: $yg-accent-700; }

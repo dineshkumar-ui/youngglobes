@@ -1,0 +1,49 @@
+// =============================================================================
+// Sections › Stats strip
+// =============================================================================
+
+.yg-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+
+  @media (max-width: 767.98px) { grid-template-columns: repeat(2, 1fr); }
+
+  &__item { text-align: left; }
+
+  &__value {
+    font-family: $yg-font-display;
+    font-weight: 600;
+    @include yg-fluid(font-size, 2.2rem, 3rem);
+    line-height: 1;
+    color: $yg-ink;
+
+    .suffix { color: $yg-accent-700; }
+  }
+
+  &__label {
+    margin-top: 0.5rem;
+    color: $yg-muted;
+    font-size: 0.92rem;
+  }
+}
+
+.yg-section--dark .yg-stats__value { color: #fff; }
+.yg-section--dark .yg-stats__label { color: $yg-on-dark-muted; }
+
+// Inline stat row used in hero footer.
+.yg-stat-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 2.5rem;
+
+  &__item strong {
+    font-family: $yg-font-display;
+    font-size: 1.5rem;
+    color: $yg-ink;
+    display: block;
+    line-height: 1;
+  }
+  &__item span { font-size: 0.85rem; color: $yg-muted; }
+}

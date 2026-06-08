@@ -1,0 +1,81 @@
+// =============================================================================
+// Components › Buttons
+// Brand button styles layered over Bootstrap's .btn base.
+// =============================================================================
+
+.btn {
+  --bs-btn-font-weight: 600;
+  font-family: $yg-font-body;
+  border-radius: $yg-radius-pill;
+  padding: 0.7rem 1.4rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  line-height: 1.1;
+  transition: transform 0.16s ease, background-color 0.18s ease, color 0.18s ease,
+    border-color 0.18s ease, box-shadow 0.18s ease;
+
+  &:active { transform: translateY(1px); }
+
+  svg { width: 1.05em; height: 1.05em; }
+}
+
+// Primary — yellow pill (the signature CTA).
+.btn-accent {
+  background: $yg-accent;
+  color: $yg-ink;
+  border: 1px solid $yg-accent;
+
+  &:hover,
+  &:focus-visible {
+    background: $yg-accent-600;
+    border-color: $yg-accent-600;
+    color: $yg-ink;
+    box-shadow: 0 8px 24px rgba(246, 197, 0, 0.35);
+  }
+}
+
+// Secondary — outline on light surfaces.
+.btn-line {
+  background: transparent;
+  color: $yg-ink;
+  border: 1px solid $yg-border-strong;
+
+  &:hover,
+  &:focus-visible {
+    border-color: $yg-ink;
+    background: $yg-ink;
+    color: #fff;
+  }
+}
+
+// Ghost / outline on dark surfaces.
+.btn-line-light {
+  background: transparent;
+  color: #fff;
+  border: 1px solid $yg-on-dark-border;
+
+  &:hover,
+  &:focus-visible { background: rgba(255, 255, 255, 0.1); color: #fff; }
+}
+
+.btn-dark-solid {
+  background: $yg-ink;
+  color: #fff;
+  border: 1px solid $yg-ink;
+  &:hover { background: $yg-ink-700; color: #fff; }
+}
+
+// Inline arrow link ("Learn more →").
+.yg-arrow-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: $yg-accent-700;
+
+  svg { transition: transform 0.18s ease; }
+  &:hover { color: $yg-accent-700; }
+  &:hover svg { transform: translateX(3px); }
+}
