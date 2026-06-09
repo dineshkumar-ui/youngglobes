@@ -66,6 +66,27 @@ youngglobes/
     └── images/
 ```
 
+## Dynamic mega menu
+
+The primary navigation supports a **dynamic, editor-controlled mega menu** (the
+wide multi-column panel with an icon + blurb per service). It is driven entirely
+by **Appearance → Menus** — nothing is hard-coded:
+
+1. Build a **Primary** menu and add a top-level item (e.g. *Services*) with child
+   items nested under it.
+2. On the parent item, tick **“Display children as a mega menu”**.
+3. On each child item, pick a **Mega-menu icon** and type a one-line blurb in the
+   item’s **Description** field (enable *Description* under *Screen Options* if it
+   isn’t visible).
+
+The `Youngglobes_Bootstrap_Nav_Walker` then renders that branch as a
+`.mega-menu` grid of icon/title/description links; all other items stay as normal
+links or Bootstrap dropdowns. On desktop the panel opens on hover (click and
+keyboard still work); on mobile it collapses into the offcanvas drawer. Until a
+Primary menu is assigned, a ready-made Services mega menu is shown as a fallback
+so the feature is visible the moment the theme is activated. The admin controls
+live in `inc/mega-menu.php`; the icon set comes from `youngglobes_icon()`.
+
 ## Custom blocks
 
 Every block is **server-rendered** (`render.php`) so the front end and the

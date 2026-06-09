@@ -38,6 +38,7 @@ youngglobes_require( 'setup' );             // Theme supports, menus, image size
 youngglobes_require( 'enqueue' );           // Styles & scripts.
 youngglobes_require( 'template-tags' );     // Reusable template helpers.
 youngglobes_require( 'class-bootstrap-nav-walker' ); // Bootstrap 5 nav walker.
+youngglobes_require( 'mega-menu' );         // Dynamic mega-menu menu-item controls.
 youngglobes_require( 'post-types' );        // Resources custom post type.
 youngglobes_require( 'taxonomies' );        // Resource Type & Priority Topic.
 youngglobes_require( 'blocks' );            // Gutenberg block registration.

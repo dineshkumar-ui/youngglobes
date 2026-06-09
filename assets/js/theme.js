@@ -12,11 +12,40 @@
 
 	document.addEventListener( 'DOMContentLoaded', function () {
 		stickyHeader();
+		megaMenuHover();
 		scrollReveal();
 		statCounters();
 		testimonialSliders();
 		currentYear();
 	} );
+
+	/**
+	 * Open primary-nav dropdowns / mega panels on hover (desktop only).
+	 *
+	 * Click still works for touch and keyboard; this just adds the hover
+	 * affordance expected of a marketing mega menu. Uses Bootstrap's Dropdown
+	 * instance so Popper keeps the panel positioned under the trigger.
+	 */
+	function megaMenuHover() {
+		var desktop = window.matchMedia( '(min-width: 992px)' );
+		if ( ! desktop.matches || ! window.bootstrap ) {
+			return;
+		}
+		var items = document.querySelectorAll( '.primary-nav .nav-item.dropdown' );
+		items.forEach( function ( item ) {
+			var toggle = item.querySelector( '[data-bs-toggle="dropdown"]' );
+			if ( ! toggle ) {
+				return;
+			}
+			var dropdown = window.bootstrap.Dropdown.getOrCreateInstance( toggle );
+			item.addEventListener( 'mouseenter', function () {
+				dropdown.show();
+			} );
+			item.addEventListener( 'mouseleave', function () {
+				dropdown.hide();
+			} );
+		} );
+	}
 
 	/**
 	 * Toggle a class on the header once the page is scrolled.

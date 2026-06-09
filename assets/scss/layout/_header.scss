@@ -118,8 +118,17 @@
       border-radius: 10px;
     }
 
+    .mega-ico svg { width: 20px; height: 20px; }
+
+    .mega-tx {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      min-width: 0;
+    }
+
     .mega-t { font-weight: 600; color: $yg-ink; line-height: 1.2; }
-    .mega-d { font-size: 0.82rem; color: $yg-muted; }
+    .mega-d { font-size: 0.82rem; color: $yg-muted; line-height: 1.3; }
   }
 }
 

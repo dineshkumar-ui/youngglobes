@@ -101,6 +101,19 @@ function youngglobes_uicon( $name, $size = 20 ) {
 }
 
 /**
+ * Return a service / feature line icon as a string (non-echoing variant).
+ *
+ * @param string $name Icon key.
+ * @param int    $size Pixel size.
+ * @return string SVG markup.
+ */
+function youngglobes_get_icon( $name, $size = 24 ) {
+	ob_start();
+	youngglobes_icon( $name, $size );
+	return ob_get_clean();
+}
+
+/**
  * Print the post meta line (date + author + read time).
  */
 function youngglobes_posted_meta() {
