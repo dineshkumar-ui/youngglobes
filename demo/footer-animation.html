@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Footer — Pinnacle style (reusable)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* =====================================================================
+     Reusable animated footer (Pinnacle-inspired)
+     Drop into any new site. Change the --accent color + the text marked
+     [EDIT] and you're done. Nothing is hard-wired to one brand.
+     ===================================================================== */
+  :root{
+    --accent:#f6c500;          /* [EDIT] your brand colour */
+    --accent-bright:#ffd426;
+    --ink:#141417;             /* footer background */
+    --on-dark:#f4f4f5;         /* main text on dark */
+    --on-dark-muted:rgba(244,244,245,.60);
+    --on-dark-border:rgba(255,255,255,.12);
+    --font-display:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    --font-body:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:var(--font-body);
+    color:var(--on-dark);
+    background:#0e0e11;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* Demo scroll area — DELETE this when you embed the footer in a real page */
+  .demo-spacer{
+    min-height:70vh;display:grid;place-items:center;text-align:center;
+    color:#8a8a93;font-size:.95rem;
+    background:radial-gradient(60% 60% at 50% 0%, rgba(246,197,0,.06), transparent 70%),#0e0e11;
+  }
+  .demo-spacer span{border:1px solid var(--on-dark-border);border-radius:999px;padding:.55rem 1.1rem;}
+
+  /* =====================================================================
+     Footer shell
+     ===================================================================== */
+  .site-footer{
+    position:relative;
+    background:var(--ink);
+    color:var(--on-dark);
+    padding:clamp(4rem,9vw,8rem) 0 2rem;
+    overflow:hidden;
+  }
+  .site-footer__inner{width:min(1240px,92vw);margin:0 auto;position:relative;z-index:2;}
+  .site-footer::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(50% 45% at 50% 0%, rgba(246,197,0,.14), transparent 70%);
+  }
+
+  /* ---------- Kinetic CTA heading (word-by-word reveal) ---------- */
+  .cta__eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 1.4rem;
+  }
+  .cta__eyebrow::before{content:"";width:34px;height:1px;background:var(--accent);}
+  .cta__title{
+    font-family:var(--font-display);font-weight:700;
+    font-size:clamp(2.6rem,8vw,7rem);line-height:.98;letter-spacing:-.02em;
+    margin:0;max-width:16ch;
+  }
+  .cta__title .word{display:inline-block;overflow:hidden;vertical-align:top;}
+  .cta__title .word > span{
+    display:inline-block;transform:translateY(115%);opacity:0;
+    transition:transform .8s cubic-bezier(.22,1,.36,1), opacity .8s ease;
+  }
+  .cta__title .accent{color:var(--accent);font-style:italic;}
+  .site-footer.is-in .cta__title .word > span{transform:translateY(0);opacity:1;}
+  .site-footer.is-in .cta__title .word:nth-child(1) > span{transition-delay:.05s;}
+  .site-footer.is-in .cta__title .word:nth-child(2) > span{transition-delay:.12s;}
+  .site-footer.is-in .cta__title .word:nth-child(3) > span{transition-delay:.19s;}
+  .site-footer.is-in .cta__title .word:nth-child(4) > span{transition-delay:.26s;}
+  .site-footer.is-in .cta__title .word:nth-child(5) > span{transition-delay:.33s;}
+  .site-footer.is-in .cta__title .word:nth-child(6) > span{transition-delay:.40s;}
+
+  /* ---------- Magnetic CTA button + animated email ---------- */
+  .cta__row{display:flex;flex-wrap:wrap;align-items:center;gap:2rem;margin-top:2.6rem;}
+  .btn-magnetic{
+    --tx:0px;--ty:0px;
+    position:relative;display:inline-flex;align-items:center;gap:.8rem;
+    padding:1.05rem 2rem;border-radius:999px;
+    background:var(--accent);color:var(--ink);
+    font-family:var(--font-display);font-weight:600;font-size:1.05rem;
+    text-decoration:none;
+    transform:translate(var(--tx),var(--ty));
+    transition:transform .25s cubic-bezier(.22,1,.36,1), background .2s ease;
+    will-change:transform;
+  }
+  .btn-magnetic:hover{background:var(--accent-bright);}
+  .btn-magnetic .arrow{display:inline-grid;place-items:center;width:24px;height:24px;
+    transition:transform .35s cubic-bezier(.22,1,.36,1);}
+  .btn-magnetic:hover .arrow{transform:translateX(5px) rotate(-45deg);}
+
+  .cta__email{
+    font-family:var(--font-display);font-weight:600;
+    font-size:clamp(1.1rem,2.4vw,1.6rem);
+    color:var(--on-dark);text-decoration:none;position:relative;
+  }
+  .cta__email::after{
+    content:"";position:absolute;left:0;bottom:-4px;width:100%;height:2px;
+    background:var(--accent);transform:scaleX(0);transform-origin:right;
+    transition:transform .4s cubic-bezier(.22,1,.36,1);
+  }
+  .cta__email:hover::after{transform:scaleX(1);transform-origin:left;}
+
+  /* ---------- Infinite marquee ribbon ---------- */
+  .marquee{
+    margin:clamp(3.5rem,7vw,6rem) 0 clamp(2.5rem,5vw,4rem);
+    border-top:1px solid var(--on-dark-border);border-bottom:1px solid var(--on-dark-border);
+    padding:1.4rem 0;overflow:hidden;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+            mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+  }
+  .marquee__track{display:flex;width:max-content;animation:marquee-scroll 24s linear infinite;}
+  .marquee:hover .marquee__track{animation-play-state:paused;}
+  .marquee__track span{
+    font-family:var(--font-display);font-weight:700;
+    font-size:clamp(1.6rem,4vw,2.8rem);letter-spacing:-.01em;
+    padding:0 1.6rem;white-space:nowrap;
+  }
+  .marquee__track .dot{color:var(--accent);}
+  @keyframes marquee-scroll{to{transform:translateX(-50%);}}
+
+  /* ---------- Link columns ---------- */
+  .footer-cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem;}
+  .footer-col h4{
+    font-family:var(--font-body);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--on-dark-muted);margin:0 0 1.2rem;
+  }
+  .footer-col ul{list-style:none;margin:0;padding:0;}
+  .footer-col li + li{margin-top:.7rem;}
+  .footer-col a{
+    color:var(--on-dark);text-decoration:none;font-size:1rem;display:inline-block;
+    transition:color .25s ease, transform .35s cubic-bezier(.22,1,.36,1);
+  }
+  .footer-col a:hover{color:var(--accent);transform:translateX(6px);}
+
+  .brand-blurb{max-width:34ch;color:var(--on-dark-muted);line-height:1.55;margin:0 0 1.4rem;}
+  .brand-logo{
+    display:inline-flex;align-items:center;gap:.6rem;
+    font-family:var(--font-display);font-weight:700;font-size:1.3rem;
+    color:var(--on-dark);text-decoration:none;margin-bottom:1rem;
+  }
+  .brand-logo .mark{
+    width:28px;height:28px;border-radius:50%;
+    background:conic-gradient(from 210deg,var(--accent),#fff2b0,var(--accent));
+    box-shadow:0 0 0 3px rgba(246,197,0,.18);
+  }
+
+  /* social pills with slide-up fill */
+  .social{display:flex;gap:.6rem;margin-top:1.4rem;flex-wrap:wrap;}
+  .social a{
+    position:relative;overflow:hidden;z-index:0;
+    padding:.5rem 1.1rem;border-radius:999px;border:1px solid var(--on-dark-border);
+    color:var(--on-dark);text-decoration:none;font-size:.9rem;transition:color .3s ease;
+  }
+  .social a::before{
+    content:"";position:absolute;inset:0;z-index:-1;background:var(--accent);
+    transform:translateY(101%);transition:transform .35s cubic-bezier(.22,1,.36,1);
+  }
+  .social a:hover{color:var(--ink);}
+  .social a:hover::before{transform:translateY(0);}
+
+  /* ---------- Giant wordmark reveal ---------- */
+  .wordmark{margin-top:clamp(3rem,6vw,5rem);line-height:.8;text-align:center;overflow:hidden;}
+  .wordmark span{
+    display:block;font-family:var(--font-display);font-weight:800;
+    font-size:clamp(3.4rem,17vw,15rem);letter-spacing:-.03em;
+    background:linear-gradient(180deg,rgba(244,244,245,.14),rgba(244,244,245,.03));
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    transform:translateY(30%);opacity:0;
+    transition:transform 1s cubic-bezier(.22,1,.36,1) .2s, opacity 1s ease .2s;
+  }
+  .site-footer.is-in .wordmark span{transform:translateY(0);opacity:1;}
+
+  /* ---------- Bottom legal bar ---------- */
+  .footer-bottom{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;
+    margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid var(--on-dark-border);
+    color:var(--on-dark-muted);font-size:.88rem;
+  }
+  .footer-bottom a{color:var(--on-dark-muted);text-decoration:none;}
+  .footer-bottom a:hover{color:var(--accent);}
+  .footer-bottom .legal{display:flex;gap:1.4rem;flex-wrap:wrap;}
+  .to-top{
+    display:inline-flex;align-items:center;gap:.5rem;
+    color:var(--on-dark);text-decoration:none;font-size:.9rem;
+    border:1px solid var(--on-dark-border);border-radius:999px;padding:.5rem 1rem;
+    transition:background .25s ease,color .25s ease,border-color .25s ease;
+  }
+  .to-top:hover{background:var(--accent);color:var(--ink);border-color:var(--accent);}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    .footer-cols{grid-template-columns:1fr 1fr;gap:2.4rem 2rem;}
+    .footer-col.brand{grid-column:1 / -1;}
+  }
+  @media (max-width:560px){.footer-cols{grid-template-columns:1fr;}}
+
+  /* ---------- Respect reduced motion ---------- */
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;}
+    .cta__title .word > span,.wordmark span{transform:none;opacity:1;}
+  }
+</style>
+</head>
+<body id="top">
+
+  <!-- Demo scroll area — remove in production -->
+  <div class="demo-spacer"><span>↓ Scroll down to reveal the footer</span></div>
+
+  <!-- =====================================================================
+       FOOTER  (copy this <footer> block into your new site)
+       ===================================================================== -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="site-footer__inner">
+
+      <!-- CTA heading (each word animates in) -->
+      <p class="cta__eyebrow">Let's work together</p>
+      <h2 class="cta__title" aria-label="Let's create something remarkable">
+        <span class="word"><span>Let's</span></span>
+        <span class="word"><span>create</span></span>
+        <span class="word"><span>something</span></span>
+        <span class="word"><span class="accent">remarkable</span></span>
+      </h2>
+
+      <div class="cta__row">
+        <a class="btn-magnetic" href="#" data-magnetic>
+          Start a project
+          <span class="arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </a>
+        <a class="cta__email" href="mailto:hello@example.com">hello@example.com</a>
+      </div>
+
+      <!-- Marquee ribbon (duplicate the two <span> lines identically) -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Design <em class="dot">✦</em> Development <em class="dot">✦</em> Branding <em class="dot">✦</em> Strategy <em class="dot">✦</em> Growth <em class="dot">✦</em>&nbsp;</span>
+          <span>Design <em class="dot">✦</em> Development <em class="dot">✦</em> Branding <em class="dot">✦</em> Strategy <em class="dot">✦</em> Growth <em class="dot">✦</em>&nbsp;</span>
+        </div>
+      </div>
+
+      <!-- Columns -->
+      <div class="footer-cols">
+        <div class="footer-col brand">
+          <a class="brand-logo" href="#"><span class="mark"></span> Your Studio</a>
+          <p class="brand-blurb">One-line studio blurb goes here — say what you do and who you do it for.</p>
+          <div class="social">
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Dribbble</a>
+            <a href="#">X</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Development</a></li>
+            <li><a href="#">Branding</a></li>
+            <li><a href="#">Strategy</a></li>
+            <li><a href="#">Motion</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Work</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Journal</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+            <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><a href="#">123 Street Name,<br>City, 00000</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Giant wordmark (reveals on scroll) -->
+      <div class="wordmark" aria-hidden="true"><span>STUDIO&nbsp;NAME</span></div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p style="margin:0">© <span data-year>2026</span> Your Studio. All rights reserved.</p>
+        <div class="legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+        <a class="to-top" href="#top">Back to top ↑</a>
+      </div>
+
+    </div>
+  </footer>
+
+<script>
+  /* 1) Reveal footer (kinetic title + wordmark) when it enters the viewport */
+  (function(){
+    var footer = document.getElementById('siteFooter');
+    if(!footer) return;
+    if(!('IntersectionObserver' in window)){ footer.classList.add('is-in'); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ footer.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    },{ threshold:0.18 });
+    io.observe(footer);
+  })();
+
+  /* 2) Magnetic button — follows the cursor within a small radius */
+  (function(){
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.querySelectorAll('[data-magnetic]').forEach(function(btn){
+      var strength = 0.35;
+      btn.addEventListener('mousemove', function(ev){
+        var r = btn.getBoundingClientRect();
+        btn.style.setProperty('--tx', ((ev.clientX-(r.left+r.width/2))*strength).toFixed(1)+'px');
+        btn.style.setProperty('--ty', ((ev.clientY-(r.top+r.height/2))*strength).toFixed(1)+'px');
+      });
+      btn.addEventListener('mouseleave', function(){
+        btn.style.setProperty('--tx','0px'); btn.style.setProperty('--ty','0px');
+      });
+    });
+  })();
+
+  /* 3) Auto current year */
+  (function(){
+    var y = new Date().getFullYear();
+    document.querySelectorAll('[data-year]').forEach(function(n){ n.textContent = y; });
+  })();
+</script>
+</body>
+</html>
